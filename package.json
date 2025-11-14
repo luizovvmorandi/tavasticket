@@ -1,0 +1,21 @@
+{
+  "name": "tavasticket",
+  "version": "1.0.0",
+  "description": "Site de ingresso com a menor taxa do Brasil",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "ticket",
+    "ingresso",
+    "eventos",
+    "brasil"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
